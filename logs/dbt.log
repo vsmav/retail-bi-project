@@ -1,0 +1,34 @@
+[0m16:06:43.840285 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11348f590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11348dc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113420810>]}
+
+
+============================== 16:06:43.844785 | 6fdc0fdc-9f3b-4d63-97c5-ba80ac8371a8 ==============================
+[0m16:06:43.844785 [info ] [MainThread]: Running with dbt=1.11.11
+[0m16:06:43.845301 [debug] [MainThread]: running dbt with arguments {'quiet': 'False', 'use_colors': 'True', 'indirect_selection': 'eager', 'version_check': 'True', 'fail_fast': 'False', 'target_path': 'None', 'partial_parse': 'True', 'cache_selected_only': 'False', 'static_parser': 'True', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'write_json': 'True', 'invocation_command': 'dbt init retail_project', 'profiles_dir': '/Users/amrut_varma/.dbt', 'log_cache_events': 'False', 'log_format': 'default', 'use_experimental_parser': 'False', 'empty': 'None', 'log_path': 'logs', 'send_anonymous_usage_stats': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'no_print': 'None'}
+[0m16:06:43.857810 [info ] [MainThread]: Creating dbt configuration folder at /Users/amrut_varma/.dbt
+[0m16:06:43.859044 [debug] [MainThread]: Starter project path: /Users/amrut_varma/opt/anaconda3/envs/retail_bi/lib/python3.11/site-packages/dbt/include/starter_project
+[0m16:06:43.863622 [info ] [MainThread]: 
+Your new dbt project "retail_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:06:43.863909 [info ] [MainThread]: Setting up your profile.
+[0m16:07:30.349478 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m16:07:30.350010 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m16:07:30.350262 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m16:09:39.600172 [info ] [MainThread]: Profile retail_project written to /Users/amrut_varma/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m16:09:39.957558 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 176.20491, "process_in_blocks": "0", "process_kernel_time": 0.279663, "process_mem_max_rss": "175579136", "process_out_blocks": "0", "process_user_time": 1.326382}
+[0m16:09:39.959401 [debug] [MainThread]: Command `dbt init` succeeded at 16:09:39.959034 after 176.21 seconds
+[0m16:09:39.960054 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113432590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1134c5310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10de2a310>]}
+[0m16:09:39.960586 [debug] [MainThread]: Flushing usage events
+[0m16:09:40.235470 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw
+    database: RETAIL_DW
+    schema: RAW
+    tables:
+      - name: stores
+      - name: products
+      - name: sales
+      - name: inventory
+
